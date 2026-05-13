@@ -1,9 +1,15 @@
 import { motion } from "framer-motion";
 
 const KEYWORDS = [
+  "Ïnonvative",
   "Full-Stack",
-  "Open Source",
+  "Python",
   "React",
+  "Node.js",
+  "AWS",
+  "Docker",
+  "Security",
+  "Quality",
   "TypeScript",
   "System Design",
   "Problem Solver",
@@ -11,6 +17,7 @@ const KEYWORDS = [
   "Performance",
   "Scalable",
   "Ambitious",
+
 ];
 
 function KeywordSet() {

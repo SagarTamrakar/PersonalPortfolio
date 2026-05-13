@@ -20,7 +20,7 @@ export {
 export type { Contribution, OrgSummary } from "./openSource";
 
 export const RESUME_LINK =
-  "https://www.linkedin.com/in/sagar-tamrakar-444b9112a";
+  "https://drive.google.com/file/d/1r5gNY9tkSnDDxkZ1Eu5lPdT7DqGe6mc3/view?usp=sharing";
 export const REPO_LINK = "https://github.com/SagarTamrakar/PersonalPortfolio";
 
 export const ABOUT_ME = {
@@ -28,7 +28,7 @@ export const ABOUT_ME = {
   firstName: "Sagar",
   lastName: "Tamrakar",
   tagLine:
-    "Fullstack Developer, DevOps and AI/ML enthusiast, and quality delivery driven.",
+    "Transforming Ideas into High-Quality Products | Senior Fullstack Developer | DevOps & AI/ML Specialist | Quality-Driven Delivery.",
   intro: "Software Development Engineer based in India.",
   email: "sagar.tamrakar512@gmail.com",
 };
@@ -38,6 +38,6 @@ export const NAV_LINKS = [
   { link: "#skills", title: "Skills" },
   { link: "#education", title: "Education" },
   { link: "#projects", title: "Projects" },
-  { link: "#opensource", title: "Open Source" },
+  // { link: "#opensource", title: "Open Source" },
   { link: "#contact", title: "Contact" },
 ];

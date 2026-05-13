@@ -56,7 +56,7 @@ export default function App() {
             <Skills />
             <Education />
             <Projects />
-            <OpenSource />
+            {/* <OpenSource /> */}
             <TLDR />
             <Footer />
           </main>

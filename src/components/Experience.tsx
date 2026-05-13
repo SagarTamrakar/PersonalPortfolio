@@ -30,7 +30,7 @@ export default function Experience() {
               className="relative md:pl-12"
             >
               {/* Timeline dot */}
-              <div className="absolute left-2.5 top-1.5 hidden h-3 w-3 rounded-full border-2 border-accent bg-background md:block" />
+              <div className="absolute left-3.5 top-1.5 hidden h-3 w-3 rounded-full border-2 border-accent bg-background md:block" />
 
               <div className="glass-card p-5">
                 <div className="flex items-start justify-between gap-3">

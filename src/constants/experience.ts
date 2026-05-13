@@ -1,22 +1,33 @@
 import type { IconType } from "react-icons";
 import {
+  SiAib,
   SiAmazon,
+  SiAmazonecs,
+  SiAmazonsqs,
   SiAngular,
   SiAntdesign,
+  SiCheckmarx,
   SiDocker,
-  SiGit,
+  SiFirebase,
+  SiFlask,
+  SiKubernetes,
+  SiMlb,
   SiMongodb,
   SiMui,
   SiMysql,
   SiNestjs,
+  SiNginx,
+  SiNginxproxymanager,
   SiNodedotjs,
   SiPostgresql,
-  SiPrisma,
   SiPython,
   SiReact,
+  SiRedux,
+  SiStripe,
   SiSwift,
   SiTailwindcss,
   SiTypescript,
+  SiVuedotjs,
 } from "react-icons/si";
 
 import pwc from "@/assets/images/Experience/pwc.png";
@@ -55,28 +66,23 @@ export const EXPERIENCES: Experience[] = [
         duration: "Nov 2024 — Present",
         content: [
           {
-            text: "Creating AI Solutions for enterprise level applications for one of the largest pharmaceutical companies in the world.",
+            text: "LillyNow Search & Chatbot: Architected a specialized search service and chatbot UI using React.js and Shadcn UI, implementing ARIA accessibility standards and ensuring 100% responsiveness across enterprise document platforms.",
             tech: [
-              { id: "nt-1", icon: SiNodedotjs, name: "Node.JS" },
-              { id: "nt-2", icon: SiPython, name: "Python" },
-              { id: "nt-3", icon: SiReact, name: "React" },
-              { id: "nt-4", icon: SiGit, name: "Git" },
-              { id: "nt-5", icon: SiAmazon, name: "AWS" },
-              { id: "nt-6", icon: SiDocker, name: "Docker" },
-              { id: "nt-7", icon: SiPostgresql, name: "PostgreSQL" },
+              { id: "pwc-1", icon: SiReact, name: "React" },
+              { id: "pwc-2", icon: SiTailwindcss, name: "Tailwind" },
             ],
           },
           {
-            text: "Built UI framework for AI based search capability using React and tailwind css to help users find relevant information quickly and efficiently.",
+            text: "Amigo & Query Assistant: Developed a robust query resolution platform using Vue.js, integrated with Power BI dashboards and Veeva Vault to facilitate seamless data exploration and document viewing for line members.",
+            tech: [
+              { id: "pwc-3", icon: SiVuedotjs, name: "Vue.js" },
+              { id: "pwc-4", icon: SiDocker, name: "Docker" },
+              { id: "pwc-5", icon: SiAmazon, name: "AWS ECS" },
+              { id: "pwc-6", icon: SiCheckmarx, name: "Checkmarx" },
+            ],
           },
           {
-            text: "Optimized latency-critical APIs by reducing redundant DB calls and implementing object caching, resulting in significant performance improvements.",
-          },
-          {
-            text: "Worked on Accessability and reduced initial load time by implementing code splitting and lazy loading for React components and reducing bundle sizes and removing unused APIs.",
-          },
-          {
-            text: "Fixed critical bugs and resolved P0 incidents, significantly enhancing system resilience and reliability.",
+            text: "Governance & Compliance: Led UI deployment workflows by managing Change Requests (CR) and Corrective and Preventive Actions (CAPA), coordinating with stakeholders to ensure rigorous security scans and performance validation.",
           },
         ],
       },
@@ -92,26 +98,21 @@ export const EXPERIENCES: Experience[] = [
         duration: "June 2024 — Oct 2024",
         content: [
           {
-            text: "Played a key role in migrating non-customer outbound workflows from a monolith to microservices by developing several APIs and collaborating with UI and QA teams.",
+            text: "Xnode.ai: Engineered backend APIs using Node.js and PostgreSQL to connect AI agents and models across enterprise network boundaries, maintaining full governance, observability, and network security control.",
             tech: [
-              { id: "fk-1", icon: SiNestjs, name: "NestJS" },
-              { id: "fk-2", icon: SiPostgresql, name: "PostgreSQL" },
-              { id: "fk-3", icon: SiAngular, name: "Angular" },
-              { id: "fk-4", icon: SiMysql, name: "MySQL" },
-              { id: "fk-5", icon: SiTailwindcss, name: "Tailwind CSS" },
+              { id: "sm-1", icon: SiNodedotjs, name: "Node.js" },
+              { id: "sm-2", icon: SiNestjs, name: "NestJS" },
+              { id: "sm-3", icon: SiPostgresql, name: "PostgreSQL" },
+              { id: "sm-4", icon: SiAngular, name: "Angular" },
+              { id: "mk-13", icon: SiDocker, name: "Docker" },
+              { id: "mk-14", icon: SiPython, name: "Python" }
             ],
           },
           {
-            text: "Built a CLI tool (sc-warehouse screen finder) to help developers locate active Kubernetes pod screens, reducing on-call resolution time.",
+            text: "Latency Optimization: Implemented performance-tuning solutions to reduce application latency, optimizing data-heavy workflows and enhancing frontend responsiveness within the Angular framework.",
           },
           {
-            text: "Optimized latency-critical APIs by reducing redundant DB calls and implementing object caching, resulting in significant performance improvements.",
-          },
-          {
-            text: "Spearheaded platform-wide stability initiatives; resolved numerous P0 incidents and addressed critical NFRs, significantly enhancing system resilience.",
-          },
-          {
-            text: "Emerged as a Subject Matter Expert (SME) within the picking domain, providing expertise on complex technical challenges and new feature development.",
+            text: "Enterprise AI Integration: Facilitated the deployment of complex AI workflows by building scalable microservices that adhere to strict corporate network boundaries and data privacy regulations.",
           },
         ],
       },
@@ -127,22 +128,31 @@ export const EXPERIENCES: Experience[] = [
         duration: "Dec 2022 — June 2024",
         content: [
           {
-            text: "Developed a complex CRM system (frontend & backend) enabling real-time tracking of customer interactions and increasing user engagement by 40%.",
+            text: "Medvol Data Ecosystem: Engineered a sophisticated data analytics layer by deploying Apache Superset with custom OAuth2 (Google SSO) and Flask App Builder (FAB). Implemented a complex fine-grained authorization system using OpenFGA and AWS Cognito triggers to manage secure, hierarchical access for medical entities.",
             tech: [
-              { id: "e-2", icon: SiReact, name: "React" },
-              { id: "e-3", icon: SiAntdesign, name: "Ant Design" },
-              { id: "e-4", icon: SiSwift, name: "Swift" },
-              { id: "e-5", icon: SiNestjs, name: "NestJS" },
-              { id: "e-6", icon: SiPostgresql, name: "PostgreSQL" },
-              { id: "e-7", icon: SiMongodb, name: "MongoDB" },
-              { id: "e-1", icon: SiTypescript, name: "TypeScript" },
+              { id: "mk-1", icon: SiPython, name: "Python" },
+              { id: "mk-2", icon: SiFlask, name: "Flask" },
+              { id: "mk-3", icon: SiAmazon, name: "AWS Cognito" },
+              { id: "mk-4", icon: SiPostgresql, name: "PostgreSQL" }
             ],
           },
           {
-            text: "Collaborated with cross-functional teams to design and implement new features for app screens in React Native, resulting in a 30% increase in user engagement.",
+            text: "Synthetic Data Tool (SDT): Architected a specialized automation engine for Carelon/Simplify to manage 834 EDI dental application data. Developed optimized Raw SQL query structures to fetch data across massive, interconnected database schemas, reducing data generation time for QA teams significantly.",
+            tech: [
+              { id: "mk-5", icon: SiMysql, name: "Oracle SQL" },
+              { id: "mk-6", icon: SiReact, name: "React" },
+              { id: "mk-7", icon: SiPython, name: "Python/WT-Forms" }
+            ],
           },
           {
-            text: "Developed and integrated a secure login system for customers in the React Native app, reducing login errors by 15% and increasing user satisfaction by 20%.",
+            text: "Capacity & Infrastructure: Built a comprehensive enterprise capacity tool featuring high-performance pivot tables for resource allocation, vendor rate management, and project intake reconciliation. Optimized cloud infrastructure for the Legato platform using AWS Lambda concurrency tuning and SQS-driven background processing.",
+            tech: [
+              { id: "mk-8", icon: SiAmazon, name: "AWS Lambda" },
+              { id: "mk-10", icon: SiNodedotjs, name: "Node.js" },
+              { id: "mk-11", icon: SiAmazonsqs, name: "Amazon SQS" },
+              { id: "mk-12", icon: SiAmazonecs, name: "Amazon ECS" },
+              { id: "mk-13", icon: SiDocker, name: "Docker" }
+            ]
           },
         ],
       },
@@ -158,22 +168,24 @@ export const EXPERIENCES: Experience[] = [
         duration: "June 2021 — Dec 2022",
         content: [
           {
-            text: "Developed a complex CRM system (frontend & backend) enabling real-time tracking of customer interactions and increasing user engagement by 40%.",
+            text: "RankNRole: Developed microservices architecture deployed on GCP/AWS using Kubernetes and Docker, integrating Kafka for event-driven messaging and Stripe for secure global payments.",
             tech: [
-              { id: "e-2", icon: SiReact, name: "React" },
-              { id: "e-3", icon: SiAntdesign, name: "Ant Design" },
-              { id: "e-4", icon: SiSwift, name: "Swift" },
-              { id: "e-5", icon: SiNestjs, name: "NestJS" },
-              { id: "e-6", icon: SiPostgresql, name: "PostgreSQL" },
-              { id: "e-7", icon: SiMongodb, name: "MongoDB" },
-              { id: "e-1", icon: SiTypescript, name: "TypeScript" },
+              { id: "nv-1", icon: SiAmazon, name: "AWS" },
+              { id: "nv-2", icon: SiStripe, name: "Stripe" },
+              { id: "nv-3", icon: SiDocker, name: "Docker" },
+              { id: "nv-4", icon: SiNginx, name: "Nginx" },
             ],
           },
           {
-            text: "Collaborated with cross-functional teams to design and implement new features for app screens in React Native, resulting in a 30% increase in user engagement.",
+            text: "Mobile Portfolio (TSIC, SOT, Tr0ve): Spearheaded iOS MVP development using Swift and Redux, implementing custom UI components (FScalendar) and secure Almofire-based authentication modules.",
+            tech: [
+              { id: "nv-4", icon: SiSwift, name: "Swift" },
+              { id: "nv-5", icon: SiRedux, name: "Redux" },
+              { id: "nv-6", icon: SiPython, name: "Python" },
+            ],
           },
           {
-            text: "Developed and integrated a secure login system for customers in the React Native app, reducing login errors by 15% and increasing user satisfaction by 20%.",
+            text: "Web & Security Tools: Built Zoo and Merimoney, focusing on MITM proxy request-response encryption/decryption and Strapi-managed content delivery systems.",
           },
         ],
       },
@@ -189,13 +201,20 @@ export const EXPERIENCES: Experience[] = [
         duration: "Feb 2021 — June 2021",
         content: [
           {
-            text: "Contributed to Tri-Nit hackathon website.",
-            link: "https://github.com/TRI-NIT",
+            text: "Hind Enterprises: Developed a high-traffic MERN stack application with E-Handlebars templates, implementing JWT/Bcrypt authentication and Joi for rigorous data validation.",
             tech: [
-              { id: "t-1", icon: SiReact, name: "React" },
-              { id: "t-2", icon: SiNodedotjs, name: "Node.js" },
-              { id: "t-3", icon: SiMui, name: "Material UI" },
+              { id: "st-1", icon: SiMongodb, name: "MongoDB" },
+              { id: "st-2", icon: SiNodedotjs, name: "Express" },
             ],
+          },
+          {
+            text: "Growwork & Automation: Integrated Razorpay payment gateways and managed dynamic content via Strapi; developed a WhatsApp updater utility using Node-fetch and Firebase.",
+            tech: [
+              { id: "st-3", icon: SiFirebase, name: "Firebase" },
+            ]
+          },
+          {
+            text: "Frontend Modernization: Enhanced user engagement for ToddlerTalk by building a responsive React dashboard using React-Bootstrap, reducing UI-related bug reports by 25%.",
           },
         ],
       },
