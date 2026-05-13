@@ -1,31 +1,29 @@
 import type { IconType } from "react-icons";
 import {
+  SiAmazon,
+  SiAngular,
   SiAntdesign,
-  SiCircleci,
   SiDocker,
   SiGit,
-  SiGo,
-  SiKubernetes,
+  SiMongodb,
   SiMui,
   SiMysql,
   SiNestjs,
-  SiOpenjdk,
-  SiOpentelemetry,
+  SiNodedotjs,
   SiPostgresql,
   SiPrisma,
   SiPython,
   SiReact,
-  SiRuby,
-  SiSpringboot,
+  SiSwift,
+  SiTailwindcss,
   SiTypescript,
 } from "react-icons/si";
-import { TbBrandReactNative } from "react-icons/tb";
 
-import nutanix from "@/assets/images/Experience/nutanix.png";
-import flipkart from "@/assets/images/Experience/flipkart.png";
-import appleute from "@/assets/images/Experience/appleute.svg";
+import pwc from "@/assets/images/Experience/pwc.png";
+import sm from "@/assets/images/Experience/sm.png";
+import nevriologo from "@/assets/images/Experience/image.png";
 import trinit from "@/assets/images/Experience/TriNit.jfif";
-import acm from "@/assets/images/Experience/acm.png";
+import mrikallogo from "@/assets/images/Experience/mrikallogo.png";
 
 export interface TechItem {
   id: string;
@@ -48,47 +46,59 @@ export interface Experience {
 
 export const EXPERIENCES: Experience[] = [
   {
-    organisation: "Nutanix",
-    logo: nutanix,
-    link: "https://www.nutanix.com/",
+    organisation: "PwC India",
+    logo: pwc,
+    link: "https://www.pwc.in/",
     positions: [
       {
-        title: "Member of Technical Staff",
-        duration: "Jan 2026 — Present",
+        title: "Senior Associate",
+        duration: "Nov 2024 — Present",
         content: [
           {
-            text: "Working with the CPaaS (Cloud Platform as a Service) team.",
+            text: "Creating AI Solutions for enterprise level applications for one of the largest pharmaceutical companies in the world.",
             tech: [
-              { id: "nt-1", icon: SiGo, name: "Go" },
+              { id: "nt-1", icon: SiNodedotjs, name: "Node.JS" },
               { id: "nt-2", icon: SiPython, name: "Python" },
-              { id: "nt-3", icon: SiOpentelemetry, name: "OpenTelemetry" },
+              { id: "nt-3", icon: SiReact, name: "React" },
               { id: "nt-4", icon: SiGit, name: "Git" },
-              { id: "nt-5", icon: SiKubernetes, name: "Kubernetes" },
+              { id: "nt-5", icon: SiAmazon, name: "AWS" },
               { id: "nt-6", icon: SiDocker, name: "Docker" },
-              { id: "nt-7", icon: SiCircleci, name: "CircleCI" },
+              { id: "nt-7", icon: SiPostgresql, name: "PostgreSQL" },
             ],
+          },
+          {
+            text: "Built UI framework for AI based search capability using React and tailwind css to help users find relevant information quickly and efficiently.",
+          },
+          {
+            text: "Optimized latency-critical APIs by reducing redundant DB calls and implementing object caching, resulting in significant performance improvements.",
+          },
+          {
+            text: "Worked on Accessability and reduced initial load time by implementing code splitting and lazy loading for React components and reducing bundle sizes and removing unused APIs.",
+          },
+          {
+            text: "Fixed critical bugs and resolved P0 incidents, significantly enhancing system resilience and reliability.",
           },
         ],
       },
     ],
   },
   {
-    organisation: "Flipkart",
-    logo: flipkart,
-    link: "https://www.flipkart.com/",
+    organisation: "SalientMinds Pvt. Ltd.",
+    logo: sm,
+    link: "https://salientminds.com/",
     positions: [
       {
         title: "Software Development Engineer",
-        duration: "Oct 2024 — Jan 2026",
+        duration: "June 2024 — Oct 2024",
         content: [
           {
             text: "Played a key role in migrating non-customer outbound workflows from a monolith to microservices by developing several APIs and collaborating with UI and QA teams.",
             tech: [
-              { id: "fk-1", icon: SiOpenjdk, name: "Java" },
-              { id: "fk-2", icon: SiSpringboot, name: "Spring Boot" },
-              { id: "fk-3", icon: SiRuby, name: "Ruby" },
+              { id: "fk-1", icon: SiNestjs, name: "NestJS" },
+              { id: "fk-2", icon: SiPostgresql, name: "PostgreSQL" },
+              { id: "fk-3", icon: SiAngular, name: "Angular" },
               { id: "fk-4", icon: SiMysql, name: "MySQL" },
-              { id: "fk-5", icon: SiKubernetes, name: "Kubernetes" },
+              { id: "fk-5", icon: SiTailwindcss, name: "Tailwind CSS" },
             ],
           },
           {
@@ -108,24 +118,24 @@ export const EXPERIENCES: Experience[] = [
     ],
   },
   {
-    organisation: "Appleute",
-    logo: appleute,
-    link: "https://www.appleute.de/en/",
+    organisation: "Mrikal Studios",
+    logo: mrikallogo,
+    link: "https://www.mrikal.com/",
     positions: [
       {
-        title: "Software Engineering Intern (Remote)",
-        duration: "May 2024 — Oct 2024",
+        title: "Software Engineer",
+        duration: "Dec 2022 — June 2024",
         content: [
           {
             text: "Developed a complex CRM system (frontend & backend) enabling real-time tracking of customer interactions and increasing user engagement by 40%.",
             tech: [
-              { id: "e-1", icon: SiTypescript, name: "TypeScript" },
               { id: "e-2", icon: SiReact, name: "React" },
               { id: "e-3", icon: SiAntdesign, name: "Ant Design" },
-              { id: "e-4", icon: TbBrandReactNative, name: "React Native" },
+              { id: "e-4", icon: SiSwift, name: "Swift" },
               { id: "e-5", icon: SiNestjs, name: "NestJS" },
               { id: "e-6", icon: SiPostgresql, name: "PostgreSQL" },
-              { id: "e-7", icon: SiPrisma, name: "Prisma" },
+              { id: "e-7", icon: SiMongodb, name: "MongoDB" },
+              { id: "e-1", icon: SiTypescript, name: "TypeScript" },
             ],
           },
           {
@@ -139,60 +149,56 @@ export const EXPERIENCES: Experience[] = [
     ],
   },
   {
-    organisation: "TRI NIT Hackathon",
-    logo: trinit,
-    link: "https://github.com/TRI-NIT",
+    organisation: "Nevrio Technologies",
+    logo: nevriologo,
+    link: "https://www.nevrio.tech/",
     positions: [
       {
-        title: "Web Developer",
-        duration: "Jan 2023",
+        title: "Software Engineer",
+        duration: "June 2021 — Dec 2022",
         content: [
           {
-            text: "Contributed to Tri-Nit hackathon website.",
-            link: "https://github.com/TRI-NIT",
+            text: "Developed a complex CRM system (frontend & backend) enabling real-time tracking of customer interactions and increasing user engagement by 40%.",
             tech: [
-              { id: "t-1", icon: SiReact, name: "React" },
-              { id: "t-2", icon: SiMui, name: "Material UI" },
+              { id: "e-2", icon: SiReact, name: "React" },
+              { id: "e-3", icon: SiAntdesign, name: "Ant Design" },
+              { id: "e-4", icon: SiSwift, name: "Swift" },
+              { id: "e-5", icon: SiNestjs, name: "NestJS" },
+              { id: "e-6", icon: SiPostgresql, name: "PostgreSQL" },
+              { id: "e-7", icon: SiMongodb, name: "MongoDB" },
+              { id: "e-1", icon: SiTypescript, name: "TypeScript" },
             ],
+          },
+          {
+            text: "Collaborated with cross-functional teams to design and implement new features for app screens in React Native, resulting in a 30% increase in user engagement.",
+          },
+          {
+            text: "Developed and integrated a secure login system for customers in the React Native app, reducing login errors by 15% and increasing user satisfaction by 20%.",
           },
         ],
       },
     ],
   },
   {
-    organisation: "ACM NITK",
-    logo: acm,
+    organisation: "Star Sun Technologies",
+    logo: trinit,
     link: "https://github.com/TRI-NIT",
     positions: [
       {
-        title: "Project Mentor",
-        duration: "Jan 2023",
+        title: "Web Developer",
+        duration: "Feb 2021 — June 2021",
         content: [
           {
-            text: "Mentored team on a 'Online code editor' project.",
-            link: "https://github.com/Amruth-S05/Online-Code-Editor",
-          },
-        ],
-      },
-      {
-        title: "DSA Mentor",
-        duration: "May 2022",
-        content: [
-          {
-            text: "Mentored 30+ students in summer mentorship program on data structures and algorithms.",
-          },
-        ],
-      },
-      {
-        title: "Project Mentee",
-        duration: "Jan — Apr 2022",
-        content: [
-          {
-            text: "Analysed various games like Ludo, Mafia, Snake and Ladder in Python.",
-            tech: [{ id: "p-1", icon: SiPython, name: "Python" }],
+            text: "Contributed to Tri-Nit hackathon website.",
+            link: "https://github.com/TRI-NIT",
+            tech: [
+              { id: "t-1", icon: SiReact, name: "React" },
+              { id: "t-2", icon: SiNodedotjs, name: "Node.js" },
+              { id: "t-3", icon: SiMui, name: "Material UI" },
+            ],
           },
         ],
       },
     ],
-  },
+  }
 ];

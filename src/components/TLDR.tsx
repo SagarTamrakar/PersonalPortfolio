@@ -72,13 +72,13 @@ function CodeBlock() {
         {"  "}
         <span className="text-sky-300">role</span>
         <span className="text-muted-foreground">:</span>{" "}
-        <span className="text-green-400">"MTS @Nutanix"</span>
+        <span className="text-green-400">"Senior Associate @PwC"</span>
         <span className="text-muted-foreground">,</span>
         <br />
         {"  "}
         <span className="text-sky-300">passion</span>
         <span className="text-muted-foreground">:</span>{" "}
-        <span className="text-green-400">"Building & Contributing to Open Source"</span>
+        <span className="text-green-400">"AI/ML and DevOps enthusiast"</span>
         <span className="text-muted-foreground">,</span>
         <br />
         {"  "}
@@ -119,25 +119,25 @@ export default function TLDR() {
         <div className="grid grid-cols-2 gap-3 md:col-span-2">
           <StatCard
             icon={Briefcase}
-            value="1.5+"
+            value="7+"
             label="Years Experience"
             delay={0}
           />
           <StatCard
             icon={GitMerge}
-            value="35+"
+            value="200+"
             label="PRs Merged"
             delay={0.1}
           />
           <StatCard
             icon={Rocket}
-            value="11+"
+            value="20+"
             label="Projects Built"
             delay={0.15}
           />
           <StatCard
             icon={Code2}
-            value="5"
+            value="7+"
             label="Orgs Contributed"
             delay={0.2}
           />

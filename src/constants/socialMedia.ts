@@ -18,7 +18,7 @@ export const SOCIAL_MEDIA: SocialLink[] = [
   {
     id: "social-media-1",
     icon: AiFillLinkedin,
-    link: "https://www.linkedin.com/in/Sagar-Tamrakar-b616a6212/",
+    link: "https://www.linkedin.com/in/sagar-tamrakar-444b9112a",
     label: "LinkedIn",
   },
   {
@@ -30,19 +30,13 @@ export const SOCIAL_MEDIA: SocialLink[] = [
   {
     id: "social-media-3",
     icon: AiFillMail,
-    link: "mailto:SagarTamrakar512@gmail.com",
+    link: "mailto:sagar.tamrakar512@gmail.com",
     label: "Email",
   },
   {
     id: "social-media-4",
     icon: AiFillInstagram,
-    link: "https://www.instagram.com/Sagar_Tamrakar__",
+    link: "https://www.instagram.com/sagar_729",
     label: "Instagram",
-  },
-  {
-    id: "social-media-5",
-    icon: FaXTwitter,
-    link: "https://twitter.com/SagarTamrakar",
-    label: "X (Twitter)",
-  },
+  }
 ];

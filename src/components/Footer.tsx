@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Mail, ArrowUpRight } from "lucide-react";
 import { SOCIAL_MEDIA, ABOUT_ME, RESUME_LINK } from "@/constants";
 import Magnetic from "./Magnetic";
-import profilePic from "@/assets/images/profile.png";
+import profilePic from "@/assets/images/Profile.png";
 
 export default function Footer() {
   return (

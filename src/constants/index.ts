@@ -20,17 +20,17 @@ export {
 export type { Contribution, OrgSummary } from "./openSource";
 
 export const RESUME_LINK =
-  "https://drive.google.com/file/d/1fAlHoNfCHkJCkmcpGFzbanTZorT2r2U_/view";
-export const REPO_LINK = "https://github.com/Sagar-Tamrakar/Portfolio";
+  "https://www.linkedin.com/in/sagar-tamrakar-444b9112a";
+export const REPO_LINK = "https://github.com/SagarTamrakar/PersonalPortfolio";
 
 export const ABOUT_ME = {
   name: "Sagar Tamrakar",
   firstName: "Sagar",
   lastName: "Tamrakar",
   tagLine:
-    "MTS @Nutanix · Ex-SDE @Flipkart · Open Source Contributor",
+    "Fullstack Developer, DevOps and AI/ML enthusiast, and quality delivery driven.",
   intro: "Software Development Engineer based in India.",
-  email: "SagarTamrakar512@gmail.com",
+  email: "sagar.tamrakar512@gmail.com",
 };
 
 export const NAV_LINKS = [

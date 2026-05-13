@@ -1,4 +1,4 @@
-import nitk from "@/assets/images/Education/nitk.png";
+import rjit from "@/assets/images/Education/rjit.png";
 
 export interface Education {
   id: string;
@@ -6,6 +6,7 @@ export interface Education {
   title: string;
   degree: string;
   duration: string;
+  location: string;
   content1: string;
   content2: string;
 }
@@ -13,11 +14,12 @@ export interface Education {
 export const EDUCATION_LIST: Education[] = [
   {
     id: "education-1",
-    icon: nitk,
-    title: "National Institute of Technology Karnataka, Surathkal",
-    degree: "Bachelor of Technology",
+    icon: rjit,
+    title: "Rustam Ji Institute of Technology, Tekanpur, Gwalior, Madhya Pradesh",
+    degree: "Bachelor of Engineering",
     duration: "December 2020 — April 2024",
-    content1: "Major: Mechanical Engineering",
+    content1: "Major: Automobile Engineering",
     content2: "Minor: Information Technology",
+    location: "Gwalior, Madhya Pradesh",
   },
 ];
