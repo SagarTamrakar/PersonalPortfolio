@@ -7,6 +7,7 @@ export interface Education {
   degree: string;
   duration: string;
   location: string;
+  cgpa: string;
   content1: string;
   content2: string;
 }
@@ -17,9 +18,10 @@ export const EDUCATION_LIST: Education[] = [
     icon: rjit,
     title: "Rustam Ji Institute of Technology, Tekanpur, Gwalior, Madhya Pradesh",
     degree: "Bachelor of Engineering",
-    duration: "December 2020 — April 2024",
+    duration: "Aug 2014 — Mar 2018",
     content1: "Major: Automobile Engineering",
     content2: "Minor: Information Technology",
     location: "Gwalior, Madhya Pradesh",
+    cgpa: "7.37 CGPA",
   },
 ];

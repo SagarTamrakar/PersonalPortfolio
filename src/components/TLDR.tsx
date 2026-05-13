@@ -78,7 +78,7 @@ function CodeBlock() {
         {"  "}
         <span className="text-sky-300">passion</span>
         <span className="text-muted-foreground">:</span>{" "}
-        <span className="text-green-400">"AI/ML and DevOps enthusiast"</span>
+        <span className="text-green-400">"Driving Solutions | AI/ML and DevOps enthusiast"</span>
         <span className="text-muted-foreground">,</span>
         <br />
         {"  "}

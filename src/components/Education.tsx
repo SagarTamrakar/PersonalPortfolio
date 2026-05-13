@@ -80,6 +80,8 @@ export default function Education() {
               </div>
               <span className="text-border">|</span>
               <span>{edu.duration}</span>
+              <span className="text-border">|</span>
+              <span>{edu.cgpa}</span>
             </div>
           </div>
         </div>
